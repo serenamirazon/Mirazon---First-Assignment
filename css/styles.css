@@ -1,0 +1,77 @@
+body{
+    background-color: #404F68;
+    
+}
+
+header{
+    background-color: #ffffff;
+    width: 100%;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    height: 120px;
+
+}
+
+h1{
+    text-align: center;
+    color: #1c2b4b;
+
+}
+
+section{
+    background-color: #a7b9de;
+    width: 100%;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 6px;
+    height: 100%;
+}
+
+footer{
+    text-align: center;
+    background-color: #5470a0;
+    width: 100%;
+    margin: 20px;
+    padding: 10px;
+    color: aliceblue;
+    height: 100%;
+    
+}
+
+span{
+    color: rgb(7, 51, 87);
+}
+
+
+
+
+
+
+
+/*
+🎨 CSS Requirements
+
+(Each property must be used at least once. If used more than once, no points will be deducted.) ✅
+
+Use the following properties:
+
+🔹 background-color 🎨
+
+🔹 border-radius  (It can be applied to any corner. All or some  are acceptable. Any variant is accepted)   🔵
+
+🔹 width 📏
+
+🔹 height 📐
+
+🔹 margin  ( It can be applied to any side. All or some sides are acceptable. Any variant is accepted  )   📦
+
+🔹 padding  ( It can be applied to any side. All or some sides are acceptable. Any variant is accepted  )   🧩
+
+🔹 text-align 📝
+
+🔹 color 🌈
+
+📌 Important CSS Rule:
+
+Apply width to every container element, such as: header section footer
